@@ -1,6 +1,6 @@
 # Cebirci Öğretmen
 
-Öğretmenler için geliştirilen **Kelebek Dağıtım**, **Sınav Analiz** ve **Not&Performans%Proje** uygulamalarını tek bir masaüstü/mobil çatı altında toplayan, **%100 çevrimdışı** çalışan çok platformlu uygulama paketi.
+Öğretmenler için geliştirilen **Kelebek Dağıtım**, **Sınav Analiz** ve **Not&Performans&Proje** uygulamalarını tek bir masaüstü/mobil çatı altında toplayan, **%100 çevrimdışı** çalışan çok platformlu uygulama paketi.
 
 [![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FCebirci68%2Fcebirci-ogretmen%2Fmain%2Fversions.json&query=%24.version&prefix=v&label=S%C3%BCr%C3%BCm&color=0f766e&style=for-the-badge)](https://github.com/Cebirci68/cebirci-ogretmen/releases/latest)
 [![Güncelleme](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FCebirci68%2Fcebirci-ogretmen%2Fmain%2Fversions.json&query=%24.updatedAt&label=G%C3%BCncelleme&color=2563eb&style=for-the-badge)](https://github.com/Cebirci68/cebirci-ogretmen/blob/main/versions.json)
