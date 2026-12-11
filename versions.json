@@ -1,10 +1,10 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.18",
   "message": "Çevrimdışı çok platformlu sürüm ve birleşik yedekleme altyapısı hazırlandı.",
   "downloadAndroid": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.apk",
   "downloadLinux": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.appimage",
   "downloadWindows": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.zip",
   "releasePage": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest",
   "repoUrl": "https://github.com/Cebirci68/cebirci-ogretmen",
-  "updatedAt": "2026-12-11T17:20:01Z"
+  "updatedAt": "2026-12-11T18:12:48Z"
 }
