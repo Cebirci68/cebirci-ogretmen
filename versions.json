@@ -1,10 +1,10 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "message": "Sağtık menüsü eklendi.Giriş sayfası yenilendi.",
   "downloadAndroid": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.apk",
   "downloadLinux": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.appimage",
   "downloadWindows": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.zip",
   "releasePage": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest",
   "repoUrl": "https://github.com/Cebirci68/cebirci-ogretmen",
-  "updatedAt": "2026-12-13T10:36:22Z"
+  "updatedAt": "2026-12-14T12:09:04Z"
 }
