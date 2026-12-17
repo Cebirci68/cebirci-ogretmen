@@ -1,10 +1,10 @@
 {
-  "version": "1.0.23",
-  "message": "Sağtık menüsü eklendi.Giriş sayfası yenilendi.",
+  "version": "1.0.24",
+  "message": "KVKK ve MEB bilgi güvenliği uyumu: AES-256 şifreli yedekleme, ortak cihaz kalıcı veri imhası, çevrimdışı KVKK/Gizlilik merkezi, sıfır otomatik ağ trafiği ve güvenlik iyileştirmeleri.",
   "downloadAndroid": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.apk",
   "downloadLinux": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.appimage",
   "downloadWindows": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.zip",
   "releasePage": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest",
   "repoUrl": "https://github.com/Cebirci68/cebirci-ogretmen",
-  "updatedAt": "2026-12-14T12:09:04Z"
+  "updatedAt": "2026-12-17T03:38:19Z"
 }
