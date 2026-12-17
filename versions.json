@@ -1,10 +1,10 @@
 {
-  "version": "1.0.24",
-  "message": "KVKK ve MEB bilgi güvenliği uyumu: AES-256 şifreli yedekleme, ortak cihaz kalıcı veri imhası, çevrimdışı KVKK/Gizlilik merkezi, sıfır otomatik ağ trafiği ve güvenlik iyileştirmeleri.",
-  "downloadAndroid": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.apk",
-  "downloadLinux": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.appimage",
-  "downloadWindows": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest/download/cebirci-ogretmen.zip",
-  "releasePage": "https://github.com/Cebirci68/cebirci-ogretmen/releases/latest",
-  "repoUrl": "https://github.com/Cebirci68/cebirci-ogretmen",
-  "updatedAt": "2026-12-17T03:38:19Z"
+  "version": "1.0.25",
+  "message": "Cebirci Öğretmen artık Cebirci Kelebek olarak güncellendi. Yeni sürümü indirerek doğrudan Cebirci Kelebek'e geçebilirsiniz.",
+  "downloadAndroid": "https://github.com/Cebirci68/cebirci-kelebek/releases/latest/download/cebirci-kelebek.apk",
+  "downloadLinux": "https://github.com/Cebirci68/cebirci-kelebek/releases/latest/download/cebirci-kelebek.appimage",
+  "downloadWindows": "https://github.com/Cebirci68/cebirci-kelebek/releases/latest/download/cebirci-kelebek.zip",
+  "releasePage": "https://github.com/Cebirci68/cebirci-kelebek/releases/latest",
+  "repoUrl": "https://github.com/Cebirci68/cebirci-kelebek",
+  "updatedAt": "2026-12-17T07:51:36Z"
 }
